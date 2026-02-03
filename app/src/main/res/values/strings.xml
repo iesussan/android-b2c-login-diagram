@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">AndroidB2CLogin</string>
+    
+    <!-- Login Screen -->
+    <string name="login_title">Welcome</string>
+    <string name="login_subtitle">Sign in with your account</string>
+    <string name="sign_in">Sign In</string>
+    <string name="cancel">Cancel</string>
+    
+    <!-- Home Screen -->
+    <string name="home_title">Home</string>
+    <string name="welcome_back">Welcome back</string>
+    <string name="user_avatar">User avatar</string>
+    <string name="token_info">Token Information</string>
+    <string name="refresh_token">Refresh Token</string>
+    <string name="sign_out">Sign Out</string>
+    
+    <!-- Errors -->
+    <string name="error_auth_failed">Authentication failed</string>
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_cancelled">Authentication was cancelled</string>
+</resources>
